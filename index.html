@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swatchbook</title>
+<meta name="description" content="Build a color palette and see at once which pairs people can actually read, including people with color blindness.">
+<meta property="og:title" content="Swatchbook">
+<meta property="og:description" content="Build a color palette and see at once which pairs people can actually read, including people with color blindness.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/swatchbook-contrast/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/swatchbook-contrast/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FF4D8D">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="st" id="st"></div><header><h1>Swatchbook</h1><div class="b" id="cv" role="group" aria-label="See it as"></div><div class="b"><button id="rn">New palette</button><button id="css">Copy CSS</button><button id="js">Copy JSON</button></div></header>
+<main><section><h2>Can people read it?</h2><p style="margin-bottom:14px">Row color as text, column color as background. Tap a pair to test it or repair it.</p><div class="mx" id="mx"></div><div class="fx" id="fx"></div></section><section class="pv"><h2 style="margin:0">In use</h2><div class="pg" id="pg"></div><div class="two"><svg id="po" viewBox="0 0 200 260" role="img" aria-label="Poster sample"></svg><svg id="ch" viewBox="0 0 200 260" role="img" aria-label="Chart sample"></svg></div></section></main>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
